@@ -10,7 +10,7 @@ A modern and responsive interior design website built using React + Vite to show
 
 🚀 Live Demo
 👉
-https://siddhiinterior5.netlify.app
+https://siddhi-interior5.netlify.app
 
 📁 Installation 
 git clone https://github.com/your-username/siddhi-interior.git
